@@ -6,7 +6,7 @@ allowBuilds:
   '@swc/core': false
   core-js: false
   esbuild: false
-  sharp: ^0.35.5
+  sharp: false
   unrs-resolver: false
 
 minimumReleaseAgeExclude:
