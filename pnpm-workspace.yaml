@@ -6,7 +6,7 @@ allowBuilds:
   '@swc/core': false
   core-js: false
   esbuild: false
-  sharp: false
+  sharp: ^0.35.5
   unrs-resolver: false
 
 minimumReleaseAgeExclude:
@@ -18,34 +18,57 @@ minimumReleaseAgeExclude:
 overrides:
   '@babel/core': ^7.29.6
   '@babel/plugin-transform-modules-systemjs': ^7.29.4
-  '@xmldom/xmldom': ^0.9.10
-  brace-expansion@1: ^1.1.17
-  brace-expansion@5: ^5.0.9
-  dompurify: ^3.4.13
+  '@xmldom/xmldom': ^0.9.12
+  brace-expansion@1: ^1.1.21
+  brace-expansion@5: ^5.0.12
+  dompurify: ^3.4.17
   esbuild: ^0.28.1
   flatted: ^3.4.2
-  js-yaml@3: ^3.15.1
-  js-yaml@4: ^4.3.1
+  js-yaml@3: ^3.15.2
+  js-yaml@4: ^4.3.2
   lodash-es: ^4.18.0
   mermaid: ^11.16.1
   minimatch@3: ^3.1.4
-  minimatch@10: ^10.2.3
-  next: ^16.2.11
-  node-forge: ^1.4.0
+  minimatch@10: ^11.0.8
+  next: 16.4.6
+  node-forge: ^1.4.5
   picomatch@2: ^2.3.2
   picomatch@4: ^4.0.4
   postcss: ^8.5.23
-  shell-quote: ^1.8.4
+  shell-quote: ^1.11.0
   # Above next@16's declared optional range (^0.34.5) to clear the libvips CVEs
   # (CVE-2026-33327/33328/35590/35591). Only used for build-time image
   # optimization in apps/docs — verify that build if next is upgraded.
-  sharp: ^0.35.0
+  sharp: ^0.35.5
   turbo: ^2.10.7
-  undici: ^7.29.0
+  undici: ^7.30.1
   uuid: ^11.1.1
-  vite: ^7.3.5
-  vitest: ^4.1.0
-  ws@6: ^6.2.4
-  ws@7: ^7.5.11
-  ws@8: ^8.21.0
+  vite: ^7.3.8
+  vitest: ^4.1.11
+  ws@6: ^6.2.7
+  ws@7: ^7.5.14
+  ws@8: ^8.23.0
   yaml: ^2.8.3
+  axios: ^1.20.0
+  css-what@6: ^8.1.0
+  qs: ^6.16.1
+  image-size@1: ^2.0.3
+  glob@13: ^14.0.6
+  follow-redirects: ^1.16.1
+  cross-spawn: ^7.1.0
+  terser: ^5.51.3
+  source-map-js: ^1.2.2
+  semver@5: ^5.7.3
+  semver@6: ^6.3.2
+  semver@7: ^7.8.6
+  minimatch@9: ^11.0.8
+  katex: ^0.18.2
+  '@humanfs/node': ^0.16.8
+  baseline-browser-mapping: ^2.11.0
+  browserslist: ^4.28.7
+  fflate: ^0.8.3
+  joi@17: ^17.13.9
+  joi@18: ^18.3.1
+  # nextra 4.6.1 fails page prerender with zod >= 4.6; unpin once nextra supports it.
+  zod@4: 4.3.6
+  glob@10: ^14.0.6
